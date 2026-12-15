@@ -1,0 +1,54 @@
+[center][size=6][b]ICEBORN CLOCK[/b][/size]
+Real time on your HUD • 12 or 24 hours • No game memory reads
+[b]0.1.0-dev.1. DX11/DX12 beta[/b]
+
+[size=4][b]Know the time without leaving the hunt[/b][/size]
+Keep an eye on the real time while you hunt. Iceborn Clock shows your PC's clock on the HUD in 12- or 24-hour format, with its own position, size and opacity.
+
+[b]Support Development[/b]
+If this mod helps you on your hunts, you can buy me a coffee on Ko-fi. Your support helps me keep building and maintaining Iceborn Suite.
+[url=https://ko-fi.com/imkyril]Buy me a coffee on Ko-fi[/url]
+[i]Thank you for your support![/i]
+
+[b]Features[/b]
+Shows the Windows local time in the hub, on expeditions and during quests.
+Switch between 24-hour (14:05) and 12-hour (2:05 PM) format.
+Move and scale the clock, adjust foreground and background opacity independently, and hide the gold side bar to show only the time.
+Reads no game memory. The time is checked once per second on Core's background thread, and the HUD is redrawn only when the minute changes.
+
+[size=4][b]Download[/b][/size]
+One standard ZIP for new installations and updates. Includes the clock module and Iceborn Suite Core dev.23.
+
+[size=4][b]Installation[/b][/size]
+Close the game and open the folder containing MonsterHunterWorld.exe (Steam → Manage → Browse local files).
+For a clean installation with no root loader, copy nativePC and xinput9_1_0.dll from the ZIP into the game folder.
+If Stracker already loads nativePC/plugins or another Iceborn Suite tracker is working, copy only nativePC and merge the folders. Keep your current root loader, settings and hunt files.
+Install or update the other Iceborn Suite trackers with their Core dev.23 downloads. An older download that contains Core dev.22 replaces the adapter and starts Core dev.22, which does not load the clock.
+
+[size=4][b]Controls[/b][/size]
+Open Settings (F6 by default) and select Clock. Switch 24-hour format on or off, drag Scale (%), Opacity (%) and Background opacity (%) to preview the changes, and use Move HUD (M) to position the clock. Turn off Show side bar to remove the gold bar, and set Background opacity (%) to 0 to show only the time. Turn off Show clock to hide it. Settings are saved automatically.
+
+[size=4][b]Defaults[/b][/size]
+The clock starts in the upper-right corner in 24-hour format. Settings are stored under [clock] in nativePC/IcebornSuite/user/core.ini.
+
+[size=4][b]Language[/b][/size]
+The Settings tab follows the HUD language selected by Core. The time itself uses digits, with AM/PM in 12-hour format.
+
+[size=4][b]Requirements and known limits[/b][/size]
+[b]Monster Hunter: World / Iceborne on Windows x64, supported Steam executable build 421810 and DirectX 11 or DirectX 12.[/b]
+Requires Iceborn Suite Core dev.23 or newer (included). The clock shows your PC's time zone. It is not hidden automatically during cutscenes or loading screens.
+
+[size=4][b]0.1.0-dev.1 validation[/b][/size]
+Isolated DX11 and DX12 rendering tests passed in both attachment orders, including the Clock settings tab, the 12/24-hour and side-bar switches and redrawing only when the displayed time changes. Package loader tests passed on a clean install and on top of a Core dev.22 install. The player confirmed the clock, its settings and the side-bar switch in the real game.
+
+[size=4][b]Troubleshooting and removal[/b][/size]
+Check nativePC/IcebornSuite/user/core-dev5.log: it should list Core 0.1.0-dev.23 and "Module ready: clock". If it lists Core dev.22, reinstall this ZIP.
+To remove the clock, close the game and remove nativePC/IcebornSuite/modules/clock/0.1.0-dev.1/module.dll. Keep Core for the other trackers.
+To disable loading temporarily, set clock=0 under [modules] in core.ini and restart. Set it back to 1 to re-enable.
+
+[size=4][b]Credits[/b][/size]
+Iceborn Suite by Enzo. The shared runtime includes code from Iceborn Damage Meter (MIT) and MinHook (BSD 2-Clause). The package includes the third-party notices.
+
+[i]UI preview / sample data. The gallery shows the suite’s HUD rendered with sample values.[/i]
+
+[url=https://github.com/EnzoAlzueta/IcebornClock]Source code[/url]  •  [url=https://github.com/EnzoAlzueta/IcebornClock/releases]GitHub releases[/url][/center]
