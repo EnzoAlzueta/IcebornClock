@@ -6,7 +6,8 @@ Keep an eye on the real time while you hunt. Iceborn Clock shows your PC's clock
 
 ![The clock in 24-hour format with the default dark background. HUD preview with sample data.](assets/readme/hud-detail.png)
 
-**0.1.0-dev.1 — DX11/DX12 beta.** Each Iceborn Clock ZIP includes [Iceborn Suite Core](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.23 and can be installed on its own. [GitHub releases](https://github.com/EnzoAlzueta/IcebornClock/releases).
+**0.1.0-dev.1 — DX11/DX12 beta.** Each Iceborn Clock ZIP includes [Iceborn Suite Core](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.24 and can be installed on its own. [GitHub releases](https://github.com/EnzoAlzueta/IcebornClock/releases).
+The mod is also available on [Nexus Mods](https://www.nexusmods.com/monsterhunterworld/mods/9089).
 
 [Install](#install) · [Controls](#default-controls) · [Validation](#validation) · [Build](#build-and-contribute)
 
@@ -25,7 +26,7 @@ Close the game. From Steam, choose **Manage → Browse local files**. Extract th
 |---|---|
 | Clean game folder with no root loader | Copy `nativePC` and `xinput9_1_0.dll`. |
 | Stracker already loads plugins, or the suite bootstrap works | Copy only `nativePC`. |
-| Adding the clock to other Iceborn Suite trackers | Copy only `nativePC`, and update the other trackers to their Core dev.23 downloads. |
+| Adding the clock to other Iceborn Suite trackers | Copy only `nativePC`, and update the other trackers to their Core dev.23 or newer downloads. |
 
 An older tracker download that contains Core dev.22 replaces the adapter and starts Core dev.22, which does not load the clock. Reinstall this ZIP if that happens.
 
@@ -45,13 +46,13 @@ Isolated DX11 and DX12 rendering tests passed in both attachment orders, includi
 
 ## Troubleshooting and removal
 
-Check `nativePC/IcebornSuite/user/core-dev5.log`: it should list Core 0.1.0-dev.23 and `Module ready: clock`.
+Check `nativePC/IcebornSuite/user/core-dev5.log`: it should list Core 0.1.0-dev.24 and `Module ready: clock 0.1.0-dev.1`.
 
 To remove the clock, close the game and remove `nativePC/IcebornSuite/modules/clock/0.1.0-dev.1/module.dll`. Keep Core for the other trackers. To disable loading temporarily, set `clock=0` under `[modules]` in `core.ini` and restart.
 
 ## Build and contribute
 
-Requires [IcebornSuiteCore](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.23 in game. Run `build-module.cmd` with Visual Studio C++ x64 and Python to build `build/module.dll` and run its tests. The contract is `dependencies/core/clock-dev.1/iceborn_clock.h`.
+Requires [IcebornSuiteCore](https://github.com/EnzoAlzueta/IcebornSuiteCore) dev.23 or newer in game. Run `build-module.cmd` with Visual Studio C++ x64 and Python to build `build/module.dll` and run its tests. The contract is `dependencies/core/clock-dev.1/iceborn_clock.h`.
 
 Include your Core and module versions, loader, game language and reproduction steps in [bug reports](https://github.com/EnzoAlzueta/IcebornClock/issues).
 

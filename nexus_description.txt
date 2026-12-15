@@ -17,13 +17,13 @@ Move and scale the clock, adjust foreground and background opacity independently
 Reads no game memory. The time is checked once per second on Core's background thread, and the HUD is redrawn only when the minute changes.
 
 [size=4][b]Download[/b][/size]
-One standard ZIP for new installations and updates. Includes the clock module and Iceborn Suite Core dev.23.
+One standard ZIP for new installations and updates. Includes the clock module and Iceborn Suite Core dev.24.
 
 [size=4][b]Installation[/b][/size]
 Close the game and open the folder containing MonsterHunterWorld.exe (Steam → Manage → Browse local files).
 For a clean installation with no root loader, copy nativePC and xinput9_1_0.dll from the ZIP into the game folder.
 If Stracker already loads nativePC/plugins or another Iceborn Suite tracker is working, copy only nativePC and merge the folders. Keep your current root loader, settings and hunt files.
-Install or update the other Iceborn Suite trackers with their Core dev.23 downloads. An older download that contains Core dev.22 replaces the adapter and starts Core dev.22, which does not load the clock.
+Install or update the other Iceborn Suite trackers with their Core dev.23 or newer downloads. An older download that contains Core dev.22 replaces the adapter and starts Core dev.22, which does not load the clock.
 
 [size=4][b]Controls[/b][/size]
 Open Settings (F6 by default) and select Clock. Switch 24-hour format on or off, drag Scale (%), Opacity (%) and Background opacity (%) to preview the changes, and use Move HUD (M) to position the clock. Turn off Show side bar to remove the gold bar, and set Background opacity (%) to 0 to show only the time. Turn off Show clock to hide it. Settings are saved automatically.
@@ -42,7 +42,7 @@ Requires Iceborn Suite Core dev.23 or newer (included). The clock shows your PC'
 Isolated DX11 and DX12 rendering tests passed in both attachment orders, including the Clock settings tab, the 12/24-hour and side-bar switches and redrawing only when the displayed time changes. Package loader tests passed on a clean install and on top of a Core dev.22 install. The player confirmed the clock, its settings and the side-bar switch in the real game.
 
 [size=4][b]Troubleshooting and removal[/b][/size]
-Check nativePC/IcebornSuite/user/core-dev5.log: it should list Core 0.1.0-dev.23 and "Module ready: clock". If it lists Core dev.22, reinstall this ZIP.
+Check nativePC/IcebornSuite/user/core-dev5.log: it should list Core 0.1.0-dev.24 and "Module ready: clock 0.1.0-dev.1". If it lists Core dev.22, reinstall this ZIP.
 To remove the clock, close the game and remove nativePC/IcebornSuite/modules/clock/0.1.0-dev.1/module.dll. Keep Core for the other trackers.
 To disable loading temporarily, set clock=0 under [modules] in core.ini and restart. Set it back to 1 to re-enable.
 
